@@ -2,7 +2,7 @@
   "name": "action-m2pdf",
   "devDependencies": {
     "@semantic-release/changelog": "8.0.0",
-    "@semantic-release/exec": "8.0.0",
+    "@semantic-release/exec": "8.0.1",
     "@semantic-release/git": "12.0.0"
   },
   "engines": {
